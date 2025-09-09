@@ -1,0 +1,78 @@
+* {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+  }
+  
+  body {
+    min-height: 100vh;
+    background-color: #6f2767; /* added background color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  form {
+    background-color: #da9ed3; /* added background color */
+    width: 400px;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 45px;
+    color: #333;
+    font-size: 30px;
+    font-weight: bold;
+  }
+  
+  .textBox {
+    margin-bottom: 20px; /* added margin */
+  }
+  
+  .textBox label {
+    display: block;
+    margin-bottom: 10px; /* added margin */
+  }
+  
+  .textBox input {
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .loginbtn {
+    height: 50px;
+    width: 100%;
+    border: none;
+    outline: none;
+    background-color: #6f2767; /* changed background color */
+    color: #fff;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  
+  .loginbtn:hover {
+    background-color: #6f2767; /* changed hover background color */
+  }
+  
+  .signup {
+    color: #333;
+    margin-top: 45px;
+    text-align: center;
+  }
+  
+  .signup a {
+    color: #6f2767;
+    text-decoration: underline;
+  }
+  
+  
+  
